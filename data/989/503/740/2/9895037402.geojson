@@ -9,7 +9,20 @@
     "geom:bbox":"6.35167,49.48861,6.35167,49.48861",
     "geom:latitude":49.48861,
     "geom:longitude":6.35167,
+    "gn:admin1_code":"RM",
+    "gn:admin2_code":"05",
+    "gn:asciiname":"Remerschen",
+    "gn:country_code":"LU",
+    "gn:dem":154,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2960155,
+    "gn:latitude":49.48861,
+    "gn:longitude":6.35167,
+    "gn:modification_date":"2025-01-28",
+    "gn:name":"Remerschen",
     "gn:population":761,
+    "gn:timezone":"Europe/Luxembourg",
     "iso:country":"LU",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1745980847 (Schengen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2960155: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2960155"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895037402,
-    "wof:lastmodified":1795735145,
+    "wof:lastmodified":1795932853,
     "wof:name":"Remerschen",
     "wof:parent_id":1745980847,
     "wof:placetype":"locality",

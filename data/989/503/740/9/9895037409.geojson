@@ -9,6 +9,19 @@
     "geom:bbox":"6.10788,49.91006,6.10788,49.91006",
     "geom:latitude":49.91006,
     "geom:longitude":6.10788,
+    "gn:admin1_code":"DI",
+    "gn:admin2_code":"03",
+    "gn:asciiname":"Flebour",
+    "gn:country_code":"LU",
+    "gn:dem":460,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11669758,
+    "gn:latitude":49.91006,
+    "gn:longitude":6.10788,
+    "gn:modification_date":"2017-10-02",
+    "gn:name":"Flebour",
+    "gn:timezone":"Europe/Luxembourg",
     "iso:country":"LU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125333097 (Bourscheid), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11669758: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11669758"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037409,
-    "wof:lastmodified":1795735145,
+    "wof:lastmodified":1795932853,
     "wof:name":"Flebour",
     "wof:parent_id":1125333097,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"5.99785,49.87235,5.99785,49.87235",
     "geom:latitude":49.87235,
     "geom:longitude":5.99785,
+    "gn:admin1_code":"DI",
+    "gn:admin2_code":"08",
+    "gn:asciiname":"Niederfeulen",
+    "gn:country_code":"LU",
+    "gn:dem":460,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11703907,
+    "gn:latitude":49.87235,
+    "gn:longitude":5.99785,
+    "gn:modification_date":"2017-10-02",
+    "gn:name":"Niederfeulen",
+    "gn:timezone":"Europe/Luxembourg",
     "iso:country":"LU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125284603 (Feulen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703907: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703907"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037428,
-    "wof:lastmodified":1795735145,
+    "wof:lastmodified":1795932853,
     "wof:name":"Niederfeulen",
     "wof:parent_id":1125284603,
     "wof:placetype":"locality",

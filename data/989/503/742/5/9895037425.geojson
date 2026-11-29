@@ -9,6 +9,19 @@
     "geom:bbox":"6.07325,50.09253,6.07325,50.09253",
     "geom:latitude":50.09253,
     "geom:longitude":6.07325,
+    "gn:admin1_code":"CL",
+    "gn:admin2_code":"03",
+    "gn:asciiname":"Kaesfurt",
+    "gn:country_code":"LU",
+    "gn:dem":503,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11703904,
+    "gn:latitude":50.09253,
+    "gn:longitude":6.07325,
+    "gn:modification_date":"2017-10-02",
+    "gn:name":"Kaesfurt",
+    "gn:timezone":"Europe/Luxembourg",
     "iso:country":"LU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125411213 (Clervaux), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703904: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703904"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037425,
-    "wof:lastmodified":1795735145,
+    "wof:lastmodified":1795932853,
     "wof:name":"Kaesfurt",
     "wof:parent_id":1125411213,
     "wof:placetype":"locality",

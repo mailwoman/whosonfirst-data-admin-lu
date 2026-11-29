@@ -9,6 +9,19 @@
     "geom:bbox":"5.95755,49.64635,5.95755,49.64635",
     "geom:latitude":49.64635,
     "geom:longitude":5.95755,
+    "gn:admin1_code":"CA",
+    "gn:admin2_code":"07",
+    "gn:asciiname":"Windhof",
+    "gn:country_code":"LU",
+    "gn:dem":330,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694425,
+    "gn:latitude":49.64635,
+    "gn:longitude":5.95755,
+    "gn:modification_date":"2017-10-02",
+    "gn:name":"Windhof",
+    "gn:timezone":"Europe/Luxembourg",
     "iso:country":"LU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125366349 (Koerich), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694425: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694425"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037413,
-    "wof:lastmodified":1795735145,
+    "wof:lastmodified":1795932853,
     "wof:name":"Windhof",
     "wof:parent_id":1125366349,
     "wof:placetype":"locality",

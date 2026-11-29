@@ -9,7 +9,20 @@
     "geom:bbox":"6.03051,49.69001,6.03051,49.69001",
     "geom:latitude":49.69001,
     "geom:longitude":6.03051,
+    "gn:admin1_code":"CA",
+    "gn:admin2_code":"06",
+    "gn:asciiname":"Dondelange",
+    "gn:country_code":"LU",
+    "gn:dem":259,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703835,
+    "gn:latitude":49.69001,
+    "gn:longitude":6.03051,
+    "gn:modification_date":"2025-01-30",
+    "gn:name":"Dondelange",
     "gn:population":203,
+    "gn:timezone":"Europe/Luxembourg",
     "iso:country":"LU",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125376161 (Kehlen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703835: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703835"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895037419,
-    "wof:lastmodified":1795735145,
+    "wof:lastmodified":1795932853,
     "wof:name":"Dondelange",
     "wof:parent_id":1125376161,
     "wof:placetype":"locality",

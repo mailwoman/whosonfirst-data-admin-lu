@@ -9,6 +9,19 @@
     "geom:bbox":"6.38688,49.70125,6.38688,49.70125",
     "geom:latitude":49.70125,
     "geom:longitude":6.38688,
+    "gn:admin1_code":"GR",
+    "gn:admin2_code":"02",
+    "gn:asciiname":"Wecker-Gare",
+    "gn:country_code":"LU",
+    "gn:dem":227,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11703836,
+    "gn:latitude":49.70125,
+    "gn:longitude":6.38688,
+    "gn:modification_date":"2017-10-02",
+    "gn:name":"Wecker-Gare",
+    "gn:timezone":"Europe/Luxembourg",
     "iso:country":"LU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125294519 (Biwer), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11703836: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11703836"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037420,
-    "wof:lastmodified":1795735145,
+    "wof:lastmodified":1795932853,
     "wof:name":"Wecker-Gare",
     "wof:parent_id":1125294519,
     "wof:placetype":"locality",

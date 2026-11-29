@@ -9,6 +9,19 @@
     "geom:bbox":"6.3303,49.7165,6.3303,49.7165",
     "geom:latitude":49.7165,
     "geom:longitude":6.3303,
+    "gn:admin1_code":"GR",
+    "gn:admin2_code":"02",
+    "gn:asciiname":"Weydig",
+    "gn:country_code":"LU",
+    "gn:dem":282,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11694463,
+    "gn:latitude":49.7165,
+    "gn:longitude":6.3303,
+    "gn:modification_date":"2017-10-02",
+    "gn:name":"Weydig",
+    "gn:timezone":"Europe/Luxembourg",
     "iso:country":"LU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1125294519 (Biwer), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11694463: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11694463"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895037415,
-    "wof:lastmodified":1795735145,
+    "wof:lastmodified":1795932853,
     "wof:name":"Weydig",
     "wof:parent_id":1125294519,
     "wof:placetype":"locality",

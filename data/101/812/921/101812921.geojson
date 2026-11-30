@@ -15,6 +15,12 @@
     "lbl:longitude":6.283223,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101812921 name=Bains language=und privateuse=variant: \"Bains is the generic word 'baths' split off the end of Mondorf-les-Bains, not a name of the town.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":11.0,
@@ -121,9 +127,6 @@
     "name:ukr_x_preferred":[
         "\u041c\u043e\u043d\u0434\u043e\u0440\u0444-\u043b\u0435-\u0411\u0435\u043d"
     ],
-    "name:und_x_variant":[
-        "Bains"
-    ],
     "name:zho_min_nan_x_preferred":[
         "Mondorf-les-Bains"
     ],
@@ -194,7 +197,7 @@
         "ltz",
         "deu"
     ],
-    "wof:lastmodified":1626732147,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mondorf-les-Bains",
     "wof:parent_id":1125366329,
     "wof:placetype":"locality",

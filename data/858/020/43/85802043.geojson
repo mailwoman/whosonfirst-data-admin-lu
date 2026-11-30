@@ -13,6 +13,12 @@
     "lbl:latitude":49.658619,
     "lbl:longitude":6.130096,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=101751765 name=Luxembourg: \"Beggen is one of the 24 quarters of Luxembourg City; the stored point 49.6586,6.1301 sits about 1.9 km north of the quarter beside Bereldange (1745987205 at 49.6569,6.1275), which is why it resolved into Walferdange.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":49.664277,
     "mps:longitude":6.130085,
     "mz:hierarchy_label":0,
@@ -96,10 +102,10 @@
     "src:lbl_centroid":"yerbashapes",
     "wd:wordcount":86,
     "wof:belongsto":[
-        102191581,
-        1125355305,
         85633275,
-        101753071,
+        101751765,
+        102191581,
+        1125286201,
         1745977427
     ],
     "wof:breaches":[],
@@ -120,8 +126,8 @@
         {
             "continent_id":102191581,
             "country_id":85633275,
-            "localadmin_id":1125355305,
-            "locality_id":101753071,
+            "localadmin_id":1125286201,
+            "locality_id":101751765,
             "neighbourhood_id":85802043,
             "region_id":1745977427
         }
@@ -140,9 +146,9 @@
         "ltz",
         "deu"
     ],
-    "wof:lastmodified":1690938694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beggen",
-    "wof:parent_id":101753071,
+    "wof:parent_id":101751765,
     "wof:placetype":"neighbourhood",
     "wof:repo":"whosonfirst-data-admin-lu",
     "wof:superseded_by":[],
